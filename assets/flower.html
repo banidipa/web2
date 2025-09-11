@@ -7,7 +7,8 @@
      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    <header class="mx-[10px] mt-[5px] sm:mx-[50px] md:mx-[150px] flex justify-between items-center">
+    <!-- 1. Nav Section -->
+    <header class="w-[361px] h-[38px] mx-auto mt-[5px] sm:h-[71px] sm:w-[1140px] md:h-[60px] flex justify-between items-center">
         <div>
             <img src="logo.png" alt="company logo" class="w-[48px] h-[38px] md:w-[135px] md:h-[82px]">
         </div>
@@ -22,7 +23,45 @@
         </div>
     </header>
     <main>
+        <!-- 2. banner -->
+        <section class="flex flex-col md:flex-row justify-between items-center max-w-[1140px] w-full mx-auto px-4 py-12 gap-6">
+  
+            <!-- Image -->
+            <div class="md:w-1/2 w-full flex justify-center order-1 md:order-2">
+                <img src="hero-flower.png" alt="A flower picture" 
+                class="w-full max-w-full h-auto object-contain">
+            </div>
 
+            <!-- Text -->
+            <div class="md:w-1/2 w-full order-2 md:order-1">
+                <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold leading-tight">
+                ALWAYS 
+                <span class="text-[#E95A08]">FRESH</span><br>
+                <span class="text-[#E95A08]">FLOWERS</span>
+                </h1>
+                <p class="text-[#5c5c5c] mt-4 text-base sm:text-lg md:text-lg leading-relaxed">
+                Indulge your senses with the beauty and fragrance of<br>
+                our fresh flower shop. From classic roses to exotic<br>
+                blooms, we offer a wide variety of fresh flowers that<br>
+                are perfect for any occasion. 
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- 3. Plants Section -->
+        <section class="w-[393px] h-[117px] sm:w-[1140px] sm:h-[138px] mx-auto flex flex-col justify-center items-center text-center px-4">
+            <div class="md:w-1/2 ">
+                <h3 class="text-4xl sm:text-5xl md:text-7xl font-bold leading-tight">
+                   <span class="text-[#E95A08]"> Our </span> Plants
+                </h3>
+                <p class="text-[#5c5c5c] mt-4 text-base sm:text-lg md:text-lg leading-relaxed">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</p>
+            </div>
+            <div>
+
+            </div>
+        </section>
     </main>
     <footer>
 
